@@ -158,30 +158,32 @@ Advanced audits may also use server logs, crawl exports, analytics data, paid SE
 
 A tool is useful only when its findings are interpreted correctly. Always distinguish measured problems from warnings, recommendations, and speculative opportunities.
 
+
 ## Audit framework
 
 The complete checklist is organized into the following sections:
 
 1. [Website Goals & Search Strategy](audits/01-website-goals-and-search-strategy.md)
 2. [Technical SEO & Crawlability](audits/02-technical-seo-and-crawlability.md)
-3. [Content Quality & Information Architecture](audits/03-content-and-information-architecture.md)
+3. [Content Quality & Information Architecture](audits/03-content-quality-and-information-architecture.md)
 4. [On-Page SEO & Search Snippets](audits/04-on-page-seo-and-search-snippets.md)
 5. [Authority, Trust & Reputation](audits/05-authority-trust-and-reputation.md)
-6. [AI Search Visibility: GEO, AEO & LLMO](audits/06-ai-search-visibility.md)
-7. [User Experience & Conversion: SXO](audits/07-user-experience-and-conversion.md)
-8. [Website Performance & Core Web Vitals](audits/08-performance-and-core-web-vitals.md)
-9. [Local, Ecommerce & Industry-Specific SEO](audits/09-specialized-seo.md)
-10. [AI Agents & Future Readiness: AXO](audits/10-ai-agents-and-future-readiness.md)
-11. [Measurement, Reporting & Improvement](audits/11-measurement-and-reporting.md)
+6. [AI Search Visibility: GEO, AEO & LLMO](audits/06-ai-search-visibility-geo-aeo-llmo.md)
+7. [User Experience & Conversion: SXO](audits/07-user-experience-and-conversion-sxo.md)
+8. [Website Performance & Core Web Vitals](audits/08-website-performance-and-core-web-vitals.md)
+9. [Local, Ecommerce & Industry-Specific SEO](audits/09-local-ecommerce-and-industry-specific-seo.md)
+10. [AI Agents & Future Readiness: AXO](audits/10-ai-agents-and-future-readiness-axo.md)
+11. [Measurement, Reporting & Continuous Improvement](audits/11-measurement-reporting-and-continuous-improvement.md)
 12. [Security, Governance & Maintenance](audits/12-security-governance-and-maintenance.md)
 
-Additional resources:
+### Additional resources
 
 - [Quick Audit](QUICK-AUDIT.md)
+- [Complete Audit](COMPLETE-AUDIT.md)
 - [Advanced Audit](ADVANCED-AUDIT.md)
 - [Recommended Tools](TOOLS.md)
 - [SEO & AI Search Glossary](GLOSSARY.md)
-- [Change Log](CHANGELOG.md)
+- [Changelog](CHANGELOG.md)
 
 ## Principles behind this project
 
