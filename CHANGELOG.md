@@ -15,8 +15,6 @@ The format is inspired by [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 - Improve contribution and evidence-reporting workflows.
 - Review emerging search and AI technologies without adding unsupported optimization claims.
 
-## [1.0.0] - 2026-12-08
-
 ### Added
 - Introduced the Search Visibility & Website Experience Audit framework.
 - Added the main project README with scope, methodology, principles, and navigation.
